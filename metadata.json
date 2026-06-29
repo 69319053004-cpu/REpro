@@ -1,0 +1,6 @@
+{
+  "name": "Retro Arcade Game Launcher",
+  "description": "Full-screen retro game launcher with customizable controls, audio settings, and an interactive 2D arcade mini-game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
